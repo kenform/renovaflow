@@ -86,14 +86,16 @@ function App() {
   }
 
   return (
-    <main className="min-h-screen overflow-hidden">
+    <main className="relative min-h-screen overflow-hidden">
+      <div className="renova-material-layer" />
+      <div className="relative z-10">
       <header className="fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-ink/72 backdrop-blur-2xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
           <a href="#" className="flex items-center gap-3">
             <span className="grid h-11 w-11 place-items-center rounded-2xl border border-jade/30 bg-jade/10 text-lg font-black text-jade shadow-glow">R</span>
             <span>
               <span className="block text-sm font-black uppercase tracking-[0.22em] text-white">RenovaFlow</span>
-              <span className="block text-xs font-bold text-mist">Repair · AI · Leads</span>
+              <span className="block text-xs font-bold text-mist">Interior · Brief · Leads</span>
             </span>
           </a>
 
@@ -113,7 +115,7 @@ function App() {
 
       <section className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-12 px-5 pb-20 pt-32 lg:grid-cols-[1.05fr_.95fr] lg:px-8">
         <div>
-          <SectionLabel>ремонт · AI-заявка · Telegram-flow</SectionLabel>
+          <SectionLabel>interior studio · smart brief · warm premium</SectionLabel>
           <h1 className="mt-6 max-w-4xl text-5xl font-black tracking-tight text-white sm:text-6xl lg:text-7xl">
             Ремонт квартир без хаоса, смет “на глаз” и потерянных заявок.
           </h1>
@@ -122,7 +124,7 @@ function App() {
           </p>
 
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">
-            <a href="#quiz" className="rounded-2xl bg-jade px-7 py-4 text-center text-sm font-black text-ink shadow-glow transition hover:-translate-y-1">
+            <a href="#quiz" className="rounded-2xl bg-jade px-7 py-4 text-center text-sm font-black text-ink shadow-[0_18px_50px_rgba(215,161,95,.20)] shadow-glow transition hover:-translate-y-1">
               Рассчитать проект
             </a>
             <a href="#cases" className="rounded-2xl border border-white/15 bg-white/[0.04] px-7 py-4 text-center text-sm font-black text-white transition hover:border-jade/40 hover:bg-jade/10">
@@ -149,7 +151,7 @@ function App() {
           <div className="card-hover relative rounded-[2.5rem] border border-white/10 bg-white/[0.05] p-6 shadow-soft">
             <div className="rounded-[2rem] border border-white/10 bg-graphite p-5">
               <div className="flex items-center justify-between">
-                <p className="text-sm font-black uppercase tracking-[0.22em] text-jade">AI project assistant</p>
+                <p className="text-sm font-black uppercase tracking-[0.22em] text-jade">renovation brief assistant</p>
                 <span className="rounded-full bg-jade/15 px-3 py-1 text-xs font-black text-jade">online</span>
               </div>
 
@@ -194,7 +196,7 @@ function App() {
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {services.map((item) => (
             <article key={item.title} className="card-hover rounded-[2rem] border border-white/10 bg-white/[0.04] p-6">
-              <p className="mb-8 inline-flex rounded-full border border-sand/25 bg-sand/10 px-3 py-1 text-xs font-black uppercase tracking-[0.16em] text-sand">{item.tag}</p>
+              <p className="mb-8 inline-flex rounded-full border interior-chip px-3 py-1 text-xs font-black uppercase tracking-[0.16em] text-sand">{item.tag}</p>
               <h3 className="text-xl font-black text-white">{item.title}</h3>
               <p className="mt-4 text-sm leading-7 text-mist">{item.text}</p>
             </article>
@@ -265,7 +267,7 @@ function App() {
             <p className="mt-3 text-sm leading-7 text-white">{brief}</p>
           </div>
 
-          <button onClick={openTelegram} className="mt-6 w-full rounded-2xl bg-jade px-7 py-5 text-sm font-black text-ink transition hover:-translate-y-1">
+          <button onClick={openTelegram} className="mt-6 w-full rounded-2xl bg-jade px-7 py-5 text-sm font-black text-ink shadow-[0_18px_50px_rgba(215,161,95,.20)] transition hover:-translate-y-1">
             Скопировать brief и открыть Telegram
           </button>
         </div>
@@ -350,7 +352,7 @@ function App() {
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-mist">
             Нажмите кнопку — brief скопируется, а Telegram откроется для быстрой отправки заявки.
           </p>
-          <button onClick={openTelegram} className="mt-8 rounded-2xl bg-jade px-8 py-5 text-sm font-black text-ink transition hover:-translate-y-1">
+          <button onClick={openTelegram} className="mt-8 rounded-2xl bg-jade px-8 py-5 text-sm font-black text-ink shadow-[0_18px_50px_rgba(215,161,95,.20)] transition hover:-translate-y-1">
             Скопировать brief и открыть Telegram
           </button>
         </div>
@@ -359,6 +361,7 @@ function App() {
       <footer className="border-t border-white/10 px-5 py-10 text-center text-sm font-bold text-mist">
         RenovaFlow · AI-ready business website · demo portfolio case
       </footer>
+      </div>
     </main>
   )
 }
