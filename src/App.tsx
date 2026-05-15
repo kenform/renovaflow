@@ -103,6 +103,7 @@ function App() {
             <a className="transition hover:text-white" href="#services">Услуги</a>
             <a className="transition hover:text-white" href="#quiz">Квиз</a>
             <a className="transition hover:text-white" href="#process">Процесс</a>
+            <a className="transition hover:text-white" href="#visual">Визуал</a>
             <a className="transition hover:text-white" href="#cases">Кейсы</a>
             <a className="transition hover:text-white" href="#faq">FAQ</a>
           </nav>
@@ -290,12 +291,72 @@ function App() {
         </div>
       </section>
 
+
+      <section id="visual" className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+        <SectionLabel>визуальная система</SectionLabel>
+        <div className="mt-5 grid gap-8 lg:grid-cols-[.85fr_1.15fr]">
+          <div>
+            <h2 className="text-4xl font-black tracking-tight text-white sm:text-5xl">
+              Не просто форма заявки, а ощущение студии, которая держит ремонт под контролем.
+            </h2>
+            <p className="mt-6 text-lg leading-8 text-mist">
+              Для портфолио здесь показана логика будущего коммерческого сайта: визуальный план, материалы, этапность и “до/после” как элементы доверия.
+            </p>
+          </div>
+
+          <div className="grid gap-5">
+            <div className="before-after-panel overflow-hidden rounded-[2rem] border border-white/10 p-5 shadow-soft">
+              <div className="grid gap-4 md:grid-cols-2">
+                <div className="rounded-[1.5rem] border border-white/10 bg-black/25 p-5">
+                  <p className="text-xs font-black uppercase tracking-[0.22em] text-sand">before</p>
+                  <div className="mt-8 h-40 rounded-3xl bg-[linear-gradient(135deg,#1a1511,#0c0907)] border border-white/10" />
+                  <p className="mt-4 text-sm leading-7 text-mist">Разрозненные вводные, примерные ожидания и непонятный бюджет.</p>
+                </div>
+                <div className="rounded-[1.5rem] border border-sand/25 bg-sand/10 p-5">
+                  <p className="text-xs font-black uppercase tracking-[0.22em] text-sand">after</p>
+                  <div className="mt-8 h-40 rounded-3xl bg-[radial-gradient(circle_at_35%_20%,rgba(234,215,176,.22),transparent_28%),linear-gradient(135deg,#382416,#140d09)] border border-sand/20" />
+                  <p className="mt-4 text-sm leading-7 text-mist">Собранный brief, понятный сценарий, заявка в Telegram и быстрый старт общения.</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="grid gap-5 md:grid-cols-[1.1fr_.9fr]">
+              <div className="plan-grid rounded-[2rem] border border-white/10 p-6">
+                <p className="text-xs font-black uppercase tracking-[0.22em] text-sand">smart plan</p>
+                <div className="mt-8 grid grid-cols-3 gap-3">
+                  {['Кухня', 'Гостиная', 'Спальня', 'Санузел', 'Холл', 'Балкон'].map((room) => (
+                    <div key={room} className="rounded-2xl border border-sand/20 bg-black/25 p-4 text-sm font-black text-white">{room}</div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="rounded-[2rem] border border-white/10 bg-white/[0.035] p-6">
+                <p className="text-xs font-black uppercase tracking-[0.22em] text-sand">materials</p>
+                <div className="mt-8 grid grid-cols-2 gap-4">
+                  {[
+                    ['Дуб', 'bg-[#8b5e35]'],
+                    ['Камень', 'bg-[#c4b8a3]'],
+                    ['Графит', 'bg-[#24201d]'],
+                    ['Латунь', 'bg-[#d7a15f]'],
+                  ].map(([name, color]) => (
+                    <div key={name} className="flex items-center gap-3 rounded-2xl border border-white/10 bg-black/20 p-3">
+                      <span className={`material-dot h-9 w-9 rounded-full ${color}`} />
+                      <span className="text-sm font-black text-white">{name}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="cases" className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
         <SectionLabel>демо-кейсы</SectionLabel>
         <div className="mt-10 grid gap-5 lg:grid-cols-3">
           {cases.map((item) => (
             <article key={item.title} className="card-hover overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.04]">
-              <div className="h-56 bg-[radial-gradient(circle_at_30%_20%,rgba(105,216,202,.28),transparent_35%),radial-gradient(circle_at_75%_80%,rgba(217,196,154,.14),transparent_35%),linear-gradient(135deg,#151b24,#090b10)]" />
+              <div className="interior-case-visual"><span className="absolute left-6 top-6 rounded-full border border-sand/20 bg-ink/55 px-3 py-1 text-xs font-black uppercase tracking-[0.18em] text-sand">interior preview</span></div>
               <div className="p-6">
                 <p className="text-xs font-black uppercase tracking-[0.22em] text-sand">{item.meta}</p>
                 <h3 className="mt-4 text-2xl font-black text-white">{item.title}</h3>

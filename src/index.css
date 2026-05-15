@@ -62,3 +62,61 @@ body {
   background: linear-gradient(135deg, rgba(234,215,176,.12), rgba(215,161,95,.08));
   border-color: rgba(234,215,176,.18);
 }
+
+
+.interior-case-visual {
+  position: relative;
+  height: 14rem;
+  overflow: hidden;
+  background:
+    linear-gradient(120deg, rgba(234,215,176,.10), transparent 36%),
+    radial-gradient(circle at 30% 24%, rgba(215,161,95,.18), transparent 22%),
+    linear-gradient(135deg, #18110c 0%, #2a1c13 45%, #0b0907 100%);
+}
+
+.interior-case-visual::before {
+  content: "";
+  position: absolute;
+  inset: 18% 10% 18% 10%;
+  border: 1px solid rgba(234,215,176,.20);
+  border-radius: 28px;
+  background:
+    linear-gradient(90deg, rgba(234,215,176,.14) 0 1px, transparent 1px 100%),
+    linear-gradient(0deg, rgba(234,215,176,.10) 0 1px, transparent 1px 100%),
+    linear-gradient(135deg, rgba(255,255,255,.04), rgba(255,255,255,.01));
+  background-size: 42px 42px, 42px 42px, 100% 100%;
+}
+
+.interior-case-visual::after {
+  content: "";
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  bottom: 17%;
+  height: 26%;
+  border-radius: 24px 24px 8px 8px;
+  background:
+    linear-gradient(90deg, rgba(215,161,95,.18), rgba(234,215,176,.08)),
+    linear-gradient(180deg, rgba(255,255,255,.05), transparent);
+  border: 1px solid rgba(234,215,176,.16);
+  box-shadow: 0 24px 70px rgba(0,0,0,.28);
+}
+
+.before-after-panel {
+  background:
+    radial-gradient(circle at 18% 18%, rgba(215,161,95,.16), transparent 28%),
+    linear-gradient(135deg, rgba(255,255,255,.055), rgba(255,255,255,.02));
+}
+
+.plan-grid {
+  background:
+    linear-gradient(90deg, rgba(234,215,176,.10) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(234,215,176,.10) 1px, transparent 1px),
+    radial-gradient(circle at 70% 25%, rgba(215,161,95,.18), transparent 25%),
+    #120d09;
+  background-size: 34px 34px, 34px 34px, 100% 100%, 100% 100%;
+}
+
+.material-dot {
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), 0 18px 42px rgba(0,0,0,.24);
+}
